@@ -1,0 +1,20 @@
+Imbalanced Dataset -> terjadi karena suatu klasifikasi tidak seimbang dengan klasifikasi lainnya
+
+
+Solusi :
+- Resampling :
+	1. Over-sampling
+	2. Under-Sampling
+	3. SMOTE
+	4. Tomek Links
+
+- Model  Level Methods:
+	1. Update Loss Function 
+	2. Memilih Algoritma khusus masalah tersebut
+
+- Combine 
+	1. Under-Sampling + ensemble
+	2. Under-Sampling + Update loss function
+
+
+	
